@@ -1,4 +1,4 @@
-# Loan EMI Calculator
+`# Loan EMI Calculator
 
 A responsive loan EMI calculator for Credit Samadhaan, built with React and Vite. Enter a loan amount, an annual interest rate and a tenure, and the page shows the monthly EMI, the total interest payable and the total payment. The results update as you type.
 
