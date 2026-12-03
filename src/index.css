@@ -1,0 +1,93 @@
+/* Design tokens taken from creditsamadhaan.com */
+:root {
+  --brand-50: #eef4fb;
+  --brand-100: #d9e5f5;
+  --brand-200: #b5cbea;
+  --brand-300: #87a9da;
+  --brand-500: #3468b4;
+  --brand-600: #2457a3;
+  --brand-700: #1d4785;
+  --brand-800: #183a6b;
+  --brand-900: #142f56;
+
+  --accent-50: #ecf8f1;
+  --accent-300: #6fca99;
+  --accent-500: #25a163;
+  --accent-600: #1c8550;
+
+  --neutral-50: #fafafa;
+  --neutral-200: #e5e5e5;
+  --neutral-300: #d4d4d4;
+  --neutral-500: #737373;
+  --neutral-600: #525252;
+  --neutral-700: #404040;
+  --neutral-800: #262626;
+  --neutral-900: #171717;
+
+  --danger-600: #c2410c;
+  --danger-50: #fff7ed;
+
+  --font-display: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Open Sans', ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 24px;
+  --radius-input: 12px;
+  --radius-pill: 9999px;
+  --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --ring-card: 0 0 0 1px var(--neutral-200);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--neutral-800);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+ul {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-500);
+  outline-offset: 2px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding: 0 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding: 0 32px;
+  }
+}
